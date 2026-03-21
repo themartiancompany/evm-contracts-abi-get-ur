@@ -52,6 +52,9 @@ fi
 if [[ ! -v "_offline" ]]; then
   _offline="false"
 fi
+if [[ ! -v "_git" ]]; then
+  _git="false"
+fi
 if [[ ! -v "_git_service" ]]; then
   _git_service="github"
 fi
@@ -95,7 +98,7 @@ pkgname=(
 pkgver="0.0.0.0.0.0.0.0.0.0.0.1.1.1.1.1.1"
 _eip3091_ver="0.9.6.1"
 _commit="a88f5617538e3b070923c1c9d4d8621b21e77068"
-pkgrel=4
+pkgrel=5
 _pkgdesc=(
   "Returns ABI of a smart contract on an EVM network."
 )
