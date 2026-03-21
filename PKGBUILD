@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0
 
 #    ----------------------------------------------------------------------
-#    Copyright © 2024, 2025  Pellegrino Prevete
+#    Copyright © 2024, 2025, 2026  Pellegrino Prevete
 #
 #    All rights reserved
 #    ----------------------------------------------------------------------
@@ -98,7 +98,7 @@ pkgname=(
 pkgver="0.0.0.0.0.0.0.0.0.0.0.1.1.1.1.1.1"
 _eip3091_ver="0.9.6.1"
 _commit="a88f5617538e3b070923c1c9d4d8621b21e77068"
-pkgrel=6
+pkgrel=7
 _pkgdesc=(
   "Returns ABI of a smart contract on an EVM network."
 )
