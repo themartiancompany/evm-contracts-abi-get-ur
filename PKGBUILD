@@ -97,8 +97,8 @@ pkgname=(
 )
 pkgver="0.0.0.0.0.0.0.0.0.0.0.1.1.1.1.1.1"
 _eip3091_ver="0.9.6.1"
-_commit="c4f2041799c8589a8da1bd17521b17b7e0ee9d25"
-pkgrel=8
+_commit="378435513c4987620e6eb4eb9072c44bf924676d"
+pkgrel=9
 _pkgdesc=(
   "Returns ABI of a smart contract on an EVM network."
 )
@@ -156,8 +156,8 @@ if [[ "${_offline}" == "true" ]]; then
 fi
 _gitlab_sum='SKIP'
 _gitlab_sig_sum="SKIP"
-_github_sum="eef9ad2cc36a69f7b3322276d39aded4e3daf7a8ad434e1e1d278a572a1fa085"
-_github_sig_sum="c77c7821a44803dfb878b65ec88caeece2559d1e61096d540dab27f3dcb0de43"
+_github_sum="47c71a3a4163b1f3d4984239a1e3d164507979f0a3f442a3e4bbe0d08d076477"
+_github_sig_sum="SKIP"
 # Dvorak
 _evmfs_ns="0x87003Bd6C074C713783df04f36517451fF34CBEf"
 if [[ "${_git_service}" == "github" ]]; then
