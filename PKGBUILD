@@ -95,10 +95,10 @@ pkgbase="${_pkg}"
 pkgname=(
   "${_pkg}"
 )
-pkgver="0.0.0.0.0.0.0.0.0.0.0.1.1.1.1.1.1"
+pkgver="0.0.0.0.0.0.0.0.0.0.1"
 _eip3091_ver="0.9.6.1"
-_commit="d9052849b4a4920d4d8722a862e0c7d29c6f51c6"
-pkgrel=10
+_commit="c72712f980288503624c25e096bd8d3af370c8a4"
+pkgrel=1
 _pkgdesc=(
   "Returns ABI of a smart contract on an EVM network."
 )
@@ -124,7 +124,11 @@ depends=(
   # "${_clibs}"
   "${_py}>=${_pymajver}"
   "${_py}<${_pynextver}"
-  "${_py}-eip3091>=${_eip3091_ver}"
+  # TODO:
+  # Let's skip provides handling
+  # for another while.
+  # "${_py}-eip3091>=${_eip3091_ver}"
+  "${_py}-aioetherscan>=${_eip3091_ver}"
 )
 [[ "${_os}" != "GNU/Linux" ]] && \
 [[ "${_os}" == "Android" ]] && \
@@ -156,8 +160,8 @@ if [[ "${_offline}" == "true" ]]; then
 fi
 _gitlab_sum='SKIP'
 _gitlab_sig_sum="SKIP"
-_github_sum="ead5661c5ca01a86d3bc096e7721186338a6ece2903925c57db5b4cde765e195"
-_github_sig_sum="SKIP"
+_github_sum="4a8e6811618df8d9c611b1e81ca506e2d8277c0b01497f049f455fb08bd57367"
+_github_sig_sum="3175ce0954f430f832189b3b1a2e086db597bc311300394b9bc2b1f801cb19d3"
 # Dvorak
 _evmfs_ns="0x87003Bd6C074C713783df04f36517451fF34CBEf"
 if [[ "${_git_service}" == "github" ]]; then
